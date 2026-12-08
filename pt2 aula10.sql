@@ -85,7 +85,7 @@ VALUES
     (70, 'O Livro do Desassossego', 'Fernando Pessoa', 1980, false),
     (71, 'O Cortiço', 'Aluísio Azevedo', 1890, false);
     
-    select * from tb_livros
+    select * from tb_livros;
     
     -- NIVEL 1
 
