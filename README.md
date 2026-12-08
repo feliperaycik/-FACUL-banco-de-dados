@@ -15,8 +15,8 @@ Repositório de atividades acadêmicas da disciplina de Banco de Dados. Os exerc
 Use uma instância local de **MySQL** e um cliente SQL, como o **MySQL Workbench**. Abra os arquivos em abas separadas e execute os comandos por blocos, na ordem em que aparecem.
 
 1. **Parte 1.** Abra `pt1 20-10.sql` e execute o script para criar a base de estoque e rodar as consultas. A atividade é independente do catálogo. O script recria a tabela `produtos`, então use uma base de estudos.
-2. **Parte 2.** Abra `pt2 aula10.sql` e inicialize o banco `aula10`, a tabela `tb_livros` e a carga de 71 registros. Antes de executar o arquivo inteiro, adicione um ponto e vírgula ao `SELECT * FROM tb_livros` que aparece logo após o `INSERT`. A partir daí, execute os blocos de atualização e consulta.
-3. **Parte 3.** Abra `pt3 03-11.sql` depois de criar e popular o catálogo na Parte 2. Na Etapa 1, `TRUNCATE TABLE tb_livros` esvazia a tabela. No ponto indicado pelo comentário, execute novamente apenas o bloco `INSERT INTO tb_livros` com os 71 registros da Parte 2. Confirme a recarga com a consulta `COUNT(*)` do próprio script e siga para a Etapa 2.
+2. **Parte 2.** Abra `pt2 aula10.sql` e execute os blocos de criação do banco `aula10`, criação da tabela `tb_livros` e carga dos 71 registros. Em seguida, execute os exercícios de atualização e consulta.
+3. **Parte 3.** Abra `pt3 03-11.sql` depois de preparar o catálogo na Parte 2. Na Etapa 1, o script esvazia `tb_livros`, recarrega os 71 registros iniciais e confere a quantidade com `COUNT(*)`. Depois, execute os exercícios das Etapas 2 a 7.
 
 ## Autor
 
